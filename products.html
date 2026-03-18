@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HALOVAT® | Mahsulotlar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logo.png">
+    <style>
+        .product-img { width: 100%; height: 300px; object-fit: cover; border-radius: 15px; margin-bottom: 20px; transition: var(--transition); }
+        .modern-card:hover .product-img { transform: scale(1.02); }
+        .product-price { font-size: 1.5rem; font-weight: 700; color: var(--primary); margin: 15px 0; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="HALOVAT Logo" class="brand-logo">
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Bosh sahifa</a>
+                <a href="about.html">Biz haqimizda</a>
+                <a href="products.html" class="active">Mahsulotlar</a>
+                <a href="bonuses.html">Bonuslar</a>
+                <a href="delivery.html">Yetkazib berish</a>
+                <a href="contact.html">Aloqa</a>
+                <a href="warranty.html">Garantiya</a>
+            </nav>
+            <button class="mobile-menu-btn" id="menuBtn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="header-blob"></div>
+            <div class="container relative z-10 fade-in-up">
+                <h1>Mahsulot Katologi</h1>
+                <p>Har qanday did va ehtiyoj uchun mukammal matraslar.</p>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container">
+                <div class="grid-3">
+                    <!-- Product 1 -->
+                    <div class="modern-card fade-in-up">
+                        <img src="file:///c:/Users/hp/.gemini/antigravity/brain/cf3f99be-55ab-4f05-959c-0066c037fffa/ortopedik_mattress_1773772794911.png" alt="Ortopedik Matras" class="product-img">
+                        <h3>Ortopedik Matras</h3>
+                        <p style="color: var(--text-light); margin-top: 10px; font-size: 0.95rem;">Umurtqa pog'onasini to'g'ri ushlab turuvchi, qattiqroq asosga ega bo'lgan davolovchi matras.</p>
+                        <div class="product-price">Ehtiyojga qarab</div>
+                        <a href="order.html?type=ortopedik" class="btn btn-primary" style="width: 100%;">Buyurtma berish</a>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="modern-card fade-in-up" style="transition-delay: 0.1s;">
+                        <img src="file:///c:/Users/hp/.gemini/antigravity/brain/cf3f99be-55ab-4f05-959c-0066c037fffa/anatomik_mattress_1773772820246.png" alt="Anatomik Matras" class="product-img">
+                        <h3>Anatomik Matras</h3>
+                        <p style="color: var(--text-light); margin-top: 10px; font-size: 0.95rem;">Tana shakliga moslashuvchi, qon aylanishini yaxshilovchi, yumshoq o'rta qattiqlikdagi matras.</p>
+                        <div class="product-price">Ehtiyojga qarab</div>
+                        <a href="order.html?type=anatomik" class="btn btn-primary" style="width: 100%;">Buyurtma berish</a>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="modern-card fade-in-up" style="transition-delay: 0.2s;">
+                        <img src="file:///c:/Users/hp/.gemini/antigravity/brain/cf3f99be-55ab-4f05-959c-0066c037fffa/sintetik_mattress_1773772837392.png" alt="Sintetik Matras" class="product-img">
+                        <h3>Sintetik Matras</h3>
+                        <p style="color: var(--text-light); margin-top: 10px; font-size: 0.95rem;">Allergiyaga qarshi, yengil va havo o'tkazuvchan, byudjet va sifat mutanosib matras.</p>
+                        <div class="product-price">Ehtiyojga qarab</div>
+                        <a href="order.html?type=sintetik" class="btn btn-primary" style="width: 100%;">Buyurtma berish</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html" class="logo footer-brand-container">
+                        <img src="logo.png" alt="HALOVAT Logo">
+                    </a>
+                </div>
+                
+                <div class="footer-nav">
+                    <div class="footer-links">
+                        <h4>Kompaniya</h4>
+                        <ul>
+                            <li><a href="about.html">Biz haqimizda</a></li>
+                            <li><a href="contact.html">Aloqa</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Mijozlar uchun</h4>
+                        <ul>
+                            <li><a href="order.html">Buyurtma berish</a></li>
+                            <li><a href="delivery.html">Yetkazib berish</a></li>
+                            <li><a href="warranty.html">Kafolatlar</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HALOVAT. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

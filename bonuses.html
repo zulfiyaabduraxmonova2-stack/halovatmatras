@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HALOVAT® | Bonuslar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logo.png">
+    <style>
+        .bonus-card {
+            background: linear-gradient(135deg, #003366 0%, #001a33 100%);
+            border-radius: 20px;
+            padding: 50px;
+            color: white;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 51, 102, 0.2);
+            margin-bottom: 40px;
+        }
+        .bonus-shape {
+            position: absolute;
+            right: -100px;
+            bottom: -100px;
+            width: 400px;
+            height: 400px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 50%;
+            z-index: 1;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="HALOVAT Logo" class="brand-logo">
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Bosh sahifa</a>
+                <a href="about.html">Biz haqimizda</a>
+                <a href="products.html">Mahsulotlar</a>
+                <a href="bonuses.html" class="active">Bonuslar</a>
+                <a href="delivery.html">Yetkazib berish</a>
+                <a href="contact.html">Aloqa</a>
+                <a href="warranty.html">Garantiya</a>
+            </nav>
+            <button class="mobile-menu-btn" id="menuBtn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="header-blob"></div>
+            <div class="container relative z-10 fade-in-up">
+                <h1>Mijozlar uchun Bonuslar</h1>
+                <p>Har qanday xaridingiz endi yanada daromadli.</p>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container">
+                <div class="bonus-card fade-in-up">
+                    <div class="bonus-shape"></div>
+                    <div style="position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 30px;">
+                        <div style="max-width: 600px;">
+                            <h2 style="color: white; font-size: 2.5rem; margin-bottom: 20px;">Bepul Yostiq yoki Prostina</h2>
+                            <p style="font-size: 1.1rem; opacity: 0.9; margin-bottom: 30px;">Har bir xarid qilingan matras yoniga bepul sovg'a taqdim etiladi. O'lcham va rangni didingizga moslab tanlang!</p>
+                            <a href="order.html" class="btn" style="background: white; color: var(--primary);">Sovg'ani olish <i data-lucide="gift"></i></a>
+                        </div>
+                        <div style="background: rgba(255,255,255,0.1); padding: 30px; border-radius: 20px; backdrop-filter: blur(10px);">
+                            <i data-lucide="gift" size="80" style="color: white; opacity: 0.8;"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid-2">
+                    <div class="modern-card fade-in-up">
+                        <i data-lucide="palette" size="40" style="color: var(--primary); margin-bottom: 20px;"></i>
+                        <h3>Rangni o'zingiz tanlang</h3>
+                        <p style="color: var(--text-light); margin-top: 15px;">Faqat oq matras bilan cheklanib qolmang. Endi siz Oq, Kulrang va Qaymoq rangli matraslar materiallaridan dizayningizga mosini tanlashingiz mumkin.</p>
+                    </div>
+                    <div class="modern-card fade-in-up" style="transition-delay: 0.2s;">
+                        <i data-lucide="percent" size="40" style="color: var(--primary); margin-bottom: 20px;"></i>
+                        <h3>Maxsus Chegirmalar</h3>
+                        <p style="color: var(--text-light); margin-top: 15px;">Ikki yoki undan ortiq matras buyurtma bergan mijozlarga 10% dan 15% gacha bo'lgan qo'shimcha chegirmalar e'lon qilinadi.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html" class="logo footer-brand-container">
+                        <img src="logo.png" alt="HALOVAT Logo">
+                    </a>
+                </div>
+                
+                <div class="footer-nav">
+                    <div class="footer-links">
+                        <h4>Kompaniya</h4>
+                        <ul>
+                            <li><a href="about.html">Biz haqimizda</a></li>
+                            <li><a href="contact.html">Aloqa</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Mijozlar uchun</h4>
+                        <ul>
+                            <li><a href="order.html">Buyurtma berish</a></li>
+                            <li><a href="delivery.html">Yetkazib berish</a></li>
+                            <li><a href="warranty.html">Kafolatlar</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HALOVAT. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

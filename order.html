@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HALOVAT® | Maxsus Buyurtma</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logo.png">
+    <style>
+        .form-group { margin-bottom: 25px; }
+        .form-label { display: block; margin-bottom: 10px; font-weight: 500; color: var(--text-dark); }
+        .form-control { width: 100%; padding: 16px 20px; border: 2px solid #e1eaf2; border-radius: 12px; font-size: 1rem; transition: var(--transition); background-color: #fcfcfc; font-family: 'Poppins', sans-serif; }
+        .form-control:focus { outline: none; border-color: var(--primary); background-color: #fff; box-shadow: 0 0 0 5px rgba(0, 51, 102, 0.05); }
+        select.form-control { appearance: none; background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23003366' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e"); background-repeat: no-repeat; background-position: right 20px center; background-size: 16px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="HALOVAT Logo" class="brand-logo">
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Bosh sahifa</a>
+                <a href="about.html">Biz haqimizda</a>
+                <a href="products.html">Mahsulotlar</a>
+                <a href="bonuses.html">Bonuslar</a>
+                <a href="delivery.html">Yetkazib berish</a>
+                <a href="contact.html">Aloqa</a>
+                <a href="warranty.html">Garantiya</a>
+            </nav>
+            <button class="mobile-menu-btn" id="menuBtn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="header-blob"></div>
+            <div class="container relative z-10 fade-in-up">
+                <h1>Maxsus Buyurtma</h1>
+                <p>O'zingiz xohlagan o'lcham va rangdagi matrasni bugunoq buyurtma qiling.</p>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container">
+                <div class="grid-2">
+                    <div class="fade-in-up">
+                        <img src="file:///c:/Users/hp/.gemini/antigravity/brain/cf3f99be-55ab-4f05-959c-0066c037fffa/hero_mattress_1773772776988.png" alt="Buyurtma Matras" style="width: 100%; border-radius: 20px; margin-bottom: 30px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                        
+                        <div class="modern-card" style="background-color: var(--primary); color: white;">
+                            <div style="display: flex; align-items: center; gap: 15px;">
+                                <i data-lucide="clock" size="32"></i>
+                                <div>
+                                    <h3 style="color: white; margin: 0 0 5px 0;">Tezkor Barpo</h3>
+                                    <p style="opacity: 0.9; font-size: 0.95rem;">Buyurtmangiz 1-2 kun ichida to'liq tayyor bo'ladi.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="modern-card fade-in-up" style="transition-delay: 0.2s;">
+                        <h2 style="margin-bottom: 30px;">Buyurtma Formasi</h2>
+                        <form onsubmit="event.preventDefault(); alert('Buyurtmangiz qabul qilindi! Tez orada bog\'lanamiz.');">
+                            <div class="form-group">
+                                <label class="form-label" for="name">To'liq ismingiz</label>
+                                <input type="text" id="name" class="form-control" placeholder="Ismingizni kiriting" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label" for="phone">Telefon raqamingiz</label>
+                                <input type="tel" id="phone" class="form-control" placeholder="+998 __ ___ __ __" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label" for="type">Matras Turini Tanlang</label>
+                                <select id="type" class="form-control" required>
+                                    <option value="" disabled selected>Matras turini tanlang</option>
+                                    <option value="ortopedik">Ortopedik matras</option>
+                                    <option value="anatomik">Anatomik matras</option>
+                                    <option value="sintetik">Sintetik matras</option>
+                                </select>
+                            </div>
+
+                            <div class="grid-2" style="gap: 20px;">
+                                <div class="form-group">
+                                    <label class="form-label" for="size">O'lcham (sm)</label>
+                                    <input type="text" id="size" class="form-control" placeholder="Masalan: 200x160" required>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="color">Rang Tanlovi</label>
+                                    <select id="color" class="form-control" required>
+                                        <option value="oq" selected>Oq (Klassik)</option>
+                                        <option value="kulrang">Suyuq kulrang</option>
+                                        <option value="qaymoq">Qaymoq rang</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary" style="width: 100%; padding: 18px; font-size: 1.1rem; margin-top: 10px;">
+                                Buyurtma qoldirish
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html" class="logo footer-brand-container">
+                        <img src="logo.png" alt="HALOVAT Logo">
+                    </a>
+                </div>
+                
+                <div class="footer-nav">
+                    <div class="footer-links">
+                        <h4>Kompaniya</h4>
+                        <ul>
+                            <li><a href="about.html">Biz haqimizda</a></li>
+                            <li><a href="contact.html">Aloqa</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Mijozlar uchun</h4>
+                        <ul>
+                            <li><a href="order.html">Buyurtma berish</a></li>
+                            <li><a href="delivery.html">Yetkazib berish</a></li>
+                            <li><a href="warranty.html">Kafolatlar</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HALOVAT. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+    <script>
+        // Auto-select type based on url parameter
+        const urlParams = new URLSearchParams(window.location.search);
+        const type = urlParams.get('type');
+        if(type) {
+            const select = document.getElementById('type');
+            if(select.querySelector(`option[value="${type}"]`)) {
+                select.value = type;
+            }
+        }
+    </script>
+</body>
+</html>

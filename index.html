@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HALOVAT® | Bosh sahifa</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logo.png">
+    <style>
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            background: linear-gradient(135deg, #f0f4f8 0%, #e1eaf2 100%);
+            margin-top: -80px; /* Offset the body padding */
+            padding-top: 80px;
+        }
+        .hero h1 { font-size: 4rem; line-height: 1.1; margin-bottom: 24px; color: var(--text-dark); }
+        .hero h1 span { color: var(--primary); }
+        .hero p { font-size: 1.2rem; color: var(--text-light); margin-bottom: 40px; }
+        .hero-img-container {
+            position: relative; height: 500px; display: flex; align-items: center; justify-content: center;
+        }
+        .hero-img {
+            width: 100%; border-radius: 20px; box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+            animation: float 6s ease-in-out infinite; z-index: 2; position: relative;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+        .blob {
+            position: absolute; width: 400px; height: 400px; background: rgba(0, 51, 102, 0.05); filter: blur(40px); border-radius: 50%; z-index: 1;
+        }
+        
+        .benefits-card { text-align: center; }
+        .benefits-icon { width: 60px; height: 60px; background: rgba(0,51,102,0.1); color: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; }
+        
+        @media (max-width: 992px) {
+            .hero-container { flex-direction: column; text-align: center; }
+            .hero-img-container { height: auto; margin-top: 40px; }
+            .hero h1 { font-size: 3rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="HALOVAT Logo" class="brand-logo">
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html" class="active">Bosh sahifa</a>
+                <a href="about.html">Biz haqimizda</a>
+                <a href="products.html">Mahsulotlar</a>
+                <a href="bonuses.html">Bonuslar</a>
+                <a href="delivery.html">Yetkazib berish</a>
+                <a href="contact.html">Aloqa</a>
+                <a href="warranty.html">Garantiya</a>
+            </nav>
+            <button class="mobile-menu-btn" id="menuBtn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-container" style="display: flex; align-items: center; gap: 50px;">
+                <div class="hero-content fade-in-up" style="flex: 1;">
+                    <h1>Yuqori sifatli <span>matraslar</span></h1>
+                    <p>Sog&lsquo;lom uyqu va kunlik energiya uchun premium sifatdagi matraslar to&lsquo;plami. "Halovat" bilan hayotingizni yanada baxtli qiling.</p>
+                    <a href="order.html" class="btn btn-primary">Batafsil ma'lumot va buyurtma <i data-lucide="arrow-right"></i></a>
+                </div>
+                <!-- Embedded the Halovat mattress image ensuring the prompt requirement -->
+                <div class="hero-img-container scale-in" style="flex: 1; transition-delay: 0.2s;">
+                    <div class="blob"></div>
+                    <!-- Assuming image lives relative to html file in the artifacts folder -->
+                    <img src="file:///c:/Users/hp/.gemini/antigravity/brain/cf3f99be-55ab-4f05-959c-0066c037fffa/hero_mattress_1773772776988.png" alt="Halovat Hero Matras" class="hero-img">
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container">
+                <h2 class="section-title fade-in-up">Nega aynan Halovat?</h2>
+                <div class="grid-3">
+                    <div class="modern-card benefits-card fade-in-up">
+                        <div class="benefits-icon"><i data-lucide="star" size="28"></i></div>
+                        <h3>Maksimal Komfort</h3>
+                        <p style="margin-top: 15px; color: var(--text-light);">Tana shakliga moslashuvchi va qulay uyquni kafolatlovchi maxsus dizayn.</p>
+                    </div>
+                    <div class="modern-card benefits-card fade-in-up" style="transition-delay: 0.1s;">
+                        <div class="benefits-icon"><i data-lucide="shield-check" size="28"></i></div>
+                        <h3>Uzoq muddatli</h3>
+                        <p style="margin-top: 15px; color: var(--text-light);">Xitoyning premium texnologiyalari va 8-10 yillik xizmat kafolati.</p>
+                    </div>
+                    <div class="modern-card benefits-card fade-in-up" style="transition-delay: 0.2s;">
+                        <div class="benefits-icon"><i data-lucide="truck" size="28"></i></div>
+                        <h3>Tezkor Yetkazish</h3>
+                        <p style="margin-top: 15px; color: var(--text-light);">O&lsquo;zbekiston bo&lsquo;ylab tez va ishonchli xizmat.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="section-padding" style="background-color: white;">
+            <div class="container text-center" style="text-align: center;">
+                <h2 class="section-title fade-in-up">Bugunoq halovatingizni toping</h2>
+                <p class="fade-in-up" style="max-width: 600px; margin: 0 auto 30px; color: var(--text-light);">
+                    1-2 kun ichida o'zingiz xohlagan o'lchamda va dizaynda tayyorlab beramiz.
+                </p>
+                <a href="products.html" class="btn btn-primary fade-in-up" style="transition-delay: 0.1s;">Mahsulotlarni ko'rish</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html" class="logo footer-brand-container">
+                        <img src="logo.png" alt="HALOVAT Logo">
+                    </a>
+                    <p>Sog&lsquo;lom uyqu va kunlik energiya uchun premium sifatdagi matraslar to&lsquo;plami.</p>
+                </div>
+                
+                <div class="footer-nav">
+                    <div class="footer-links">
+                        <h4>Kompaniya</h4>
+                        <ul>
+                            <li><a href="about.html">Biz haqimizda</a></li>
+                            <li><a href="contact.html">Aloqa</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Mijozlar uchun</h4>
+                        <ul>
+                            <li><a href="order.html">Buyurtma berish</a></li>
+                            <li><a href="delivery.html">Yetkazib berish</a></li>
+                            <li><a href="warranty.html">Kafolatlar</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HALOVAT. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
